@@ -9,7 +9,7 @@ print("Variance:", np.var(x))
 print("Corrected variance:", np.var(x, ddof=1))
 print("Std:", np.std(x))
 print("Corrected std:", np.std(x, ddof=1))
-#fccbvtnhbz
+#ассиметрия
 print("Skewness:", skew(x, bias=False))
 #эксцесс
 print("Kurtosis:", kurtosis(x, bias=False))
